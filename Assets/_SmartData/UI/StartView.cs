@@ -100,9 +100,33 @@ namespace SmartData.FindFake
                     // Dugme ostaje interaktivno (bez sivog stanja); ponovni pritisak se samo ignoriše.
                     h.button.interactable = true;
                     var img = h.button.targetGraphic as UnityEngine.UI.Image;
-                    if (img != null) img.color = me && mode == StartMode.BothPlayersReady ? readyColor : (p == 2 ? accent2 : accent1);
+                    bool readyOn = me && mode == StartMode.BothPlayersReady;
+                    if (img != null) img.color = readyOn ? readyColor : (p == 2 ? accent2 : accent1);
+                    MarkConfirmed(h.button.transform, readyOn);
                 }
             }
+        }
+
+        /// <summary>
+        /// SPREMAN ostaje zelen dok i drugi igrač ne potvrdi: oznaka „SD_Border“ (standard: dugme u statusu Confirmed)
+        /// govori UI standardu huba da ovo dugme ne prefarbava u boju brenda. Oznaka je nevidljiva.
+        /// </summary>
+        static void MarkConfirmed(Transform button, bool on)
+        {
+            if (button == null) return;
+            Transform t = button.Find("SD_Border");
+            if (t == null)
+            {
+                if (!on) return;
+                var go = new GameObject("SD_Border", typeof(RectTransform), typeof(UnityEngine.UI.Image));
+                go.hideFlags = HideFlags.DontSave;
+                go.layer = button.gameObject.layer;
+                go.transform.SetParent(button, false);
+                var rt = (RectTransform)go.transform; rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.offsetMin = rt.offsetMax = Vector2.zero;
+                var im = go.GetComponent<UnityEngine.UI.Image>(); im.color = new Color(0f, 0f, 0f, 0f); im.raycastTarget = false;
+                t = go.transform;
+            }
+            t.gameObject.SetActive(on);
         }
     }
 }
