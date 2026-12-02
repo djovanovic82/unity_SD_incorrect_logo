@@ -44,6 +44,7 @@ namespace SmartData.UIStandard
             _font = _s.font;
             if (_font == null) { try { _font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); } catch (Exception) { } }
             if (_font == null) _font = Resources.Load<Font>("SmartDataUI_Font");
+            UnityEngine.SceneManagement.SceneManager.sceneLoaded += (sc, mode) => { _contrastSet.Clear(); _gameOwned.Clear(); };
         }
 
         void LateUpdate()
@@ -299,11 +300,24 @@ namespace SmartData.UIStandard
         void ContrastAgainst(Component t, float bg, Color dark)
         {
             Color cur = GetColor(t);
+            // The game sets this text's colour itself every frame (e.g. a player-coloured score): when our last fix was
+            // undone by the game, the colour is the game's choice — stop touching it, otherwise the text blinks.
+            Color mine;
+            if (_gameOwned.Contains(t)) return;
+            if (_contrastSet.TryGetValue(t, out mine) && !Same(mine, cur)) { _gameOwned.Add(t); _contrastSet.Remove(t); return; }
             float tl = Lum(cur);
-            if (tl > 0.62f && bg > 0.62f) SetColor(t, new Color(dark.r, dark.g, dark.b, cur.a));        // light on light -> dark
-            else if (tl < 0.38f && bg < 0.38f) SetColor(t, new Color(1f, 1f, 1f, cur.a));              // dark on dark -> white
-            else if (Mathf.Abs(tl - bg) < 0.3f) SetColor(t, bg > 0.5f ? new Color(dark.r, dark.g, dark.b, cur.a) : new Color(1f, 1f, 1f, cur.a)); // too close
+            Color to = cur;
+            if (tl > 0.62f && bg > 0.62f) to = new Color(dark.r, dark.g, dark.b, cur.a);        // light on light -> dark
+            else if (tl < 0.38f && bg < 0.38f) to = new Color(1f, 1f, 1f, cur.a);              // dark on dark -> white
+            else if (Mathf.Abs(tl - bg) < 0.3f) to = bg > 0.5f ? new Color(dark.r, dark.g, dark.b, cur.a) : new Color(1f, 1f, 1f, cur.a); // too close
+            if (Same(to, cur)) return;
+            SetColor(t, to);
+            _contrastSet[t] = to;
         }
+
+        readonly Dictionary<Component, Color> _contrastSet = new Dictionary<Component, Color>();
+        readonly HashSet<Component> _gameOwned = new HashSet<Component>();
+        static bool Same(Color a, Color b) { return Mathf.Abs(a.r - b.r) < 0.01f && Mathf.Abs(a.g - b.g) < 0.01f && Mathf.Abs(a.b - b.b) < 0.01f; }
 
 
         // Graphics of the canvas being processed, in draw order (back to front).
