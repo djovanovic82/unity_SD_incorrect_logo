@@ -17,4 +17,4 @@ MonoBehaviour:
   active: 1
   correctSprite: {fileID: 21300000, guid: 8658ad6f744ef4129a200cb1845b5dfe, type: 3}
   fakeSprite: {fileID: 21300000, guid: c4eb4f1aff1944710a95f15974b2aff4, type: 3}
-  differenceDescription: "Logo je spljo\u0161ten"
+  differenceDescription: "The logo is squashed"

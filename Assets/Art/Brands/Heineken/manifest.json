@@ -7,32 +7,32 @@
     {
       "id": "heineken_zvezda",
       "fake": "Heineken_greska_zvezda.png",
-      "description": "Zvezda je zelena"
+      "description": "The star is green"
     },
     {
       "id": "heineken_boja",
       "fake": "Heineken_greska_boja.png",
-      "description": "Zelena je plavičasta"
+      "description": "The logo is blue"
     },
     {
       "id": "heineken_ogledalo",
       "fake": "Heineken_greska_ogledalo.png",
-      "description": "Logo je u ogledalu"
+      "description": "The logo is mirrored"
     },
     {
       "id": "heineken_znak",
       "fake": "Heineken_greska_znak.png",
-      "description": "Nedostaje znak ®"
+      "description": "The star is missing"
     },
     {
       "id": "heineken_nagib",
       "fake": "Heineken_greska_nagib.png",
-      "description": "Logo je blago nakrivljen"
+      "description": "The logo is slightly tilted"
     },
     {
       "id": "heineken_spljosten",
       "fake": "Heineken_greska_spljosten.png",
-      "description": "Logo je spljošten"
+      "description": "The logo is squashed"
     }
   ],
   "themeName": "Heineken",

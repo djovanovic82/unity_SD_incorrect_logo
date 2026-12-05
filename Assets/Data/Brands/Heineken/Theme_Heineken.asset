@@ -44,7 +44,7 @@ MonoBehaviour:
   texts:
   - languageCode: SR
     title: "DUEL"
-    subtitle: "Prona\u0111i pogre\u0161an logo pre protivnika \u2013 dodirni ekran za po\u010Detak"
+    subtitle: "Find the fake logo before your opponent \u2013 touch the screen to start"
   - languageCode: EN
     title: FIND THE FAKE LOGO
     subtitle: "Heineken challenge \u2013 touch the screen to start"

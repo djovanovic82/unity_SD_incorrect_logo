@@ -17,4 +17,4 @@ MonoBehaviour:
   active: 1
   correctSprite: {fileID: 21300000, guid: 8658ad6f744ef4129a200cb1845b5dfe, type: 3}
   fakeSprite: {fileID: 21300000, guid: d6801bd63d154490f92b0ffb4939adc4, type: 3}
-  differenceDescription: Logo je blago nakrivljen
+  differenceDescription: "The logo is slightly tilted"
