@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — Camel brend po principu Heineken/Wargaming
+- Novi Camel logo (plavi natpis, žuta kamila) sa mekom senkom — isti logo svuda, GUID-ovi slika nepromenjeni.
+- Jedna žuta pustinja kao pozadina na svim ekranima (početni/rezultat i igra, landscape i portrait).
+- Dugmad u plavoj sa loga (#004472), natpis žut kao kamila sa loga (#EEBD4E); odbrojavanje plavo.
+- Igrači: igrač 1 plavi, igrač 2 žuti (ime ŽUTI umesto NARANDŽASTI). Teren/podloga gde je bila žuta → boja senke kamile (#C06038), da se žuti igrač vidi.
+
 ## Standard v2.0 — logo u zoni svakog igrača — 2026-11-28
 - Logo brenda u zoni svakog igrača, okrenut ka njemu: tokom igre (vodeni žig u polju igrača, ne smeta igri) i na ekranu rezultata. Providnost / uključivanje u brend profilu (Inspector).
 
