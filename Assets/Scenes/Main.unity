@@ -346,7 +346,7 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 5e3513c46904641c69c6657656111e58, type: 2}
     - {fileID: 11400000, guid: ea05db05098614661af285cca94d049f, type: 2}
     activeTheme: 1
-    activeLanguage: 0
+    activeLanguage: 1
     languages:
     - languageCode: SR
       languageName: Srpski
@@ -469,7 +469,8 @@ MonoBehaviour:
     backgroundSprite: {fileID: 21300000, guid: 798ecb000f9e34deb85e411f0caa164c, type: 3}
     backgroundFit: 0
     player1Accent: {r: 1, g: 1, b: 1, a: 1}
-    player2Accent: {r: 1, g: 1, b: 1, a: 1}
+    player2Accent: {r: 1, g: 0.78, b: 0.22, a: 1}
+    buttonsUsePlayerColor: 0
     tileSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
     tileColor: {r: 1, g: 1, b: 1, a: 1}
     tileFrameColor: {r: 0.3529, g: 0, b: 0.0627, a: 0.35}

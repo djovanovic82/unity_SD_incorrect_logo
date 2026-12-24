@@ -19,7 +19,8 @@ MonoBehaviour:
     backgroundSprite: {fileID: 21300000, guid: 798ecb000f9e34deb85e411f0caa164c, type: 3}
     backgroundFit: 0
     player1Accent: {r: 1, g: 1, b: 1, a: 1}
-    player2Accent: {r: 1, g: 1, b: 1, a: 1}
+    player2Accent: {r: 1, g: 0.78, b: 0.22, a: 1}
+    buttonsUsePlayerColor: 0
     tileSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
     tileColor: {r: 1, g: 1, b: 1, a: 1}
     tileFrameColor: {r: 0.3529, g: 0, b: 0.0627, a: 0.35}
@@ -40,6 +41,7 @@ MonoBehaviour:
     brandLogo: {fileID: 21300000, guid: a27130924f4f488a81974399d3523363, type: 3}
     circleSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   font: {fileID: 0}
+  language: EN
   tileAspect: 2
   texts:
   - languageCode: SR

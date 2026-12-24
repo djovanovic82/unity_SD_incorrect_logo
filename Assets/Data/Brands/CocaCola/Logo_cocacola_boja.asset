@@ -17,4 +17,4 @@ MonoBehaviour:
   active: 1
   correctSprite: {fileID: 21300000, guid: eb345bbfa4e684ae2b034992fa71da3e, type: 3}
   fakeSprite: {fileID: 21300000, guid: b461f8fa485394aefa8492950ba05c19, type: 3}
-  differenceDescription: "Crvena je narand\u017Eastija"
+  differenceDescription: "The red is more orange"

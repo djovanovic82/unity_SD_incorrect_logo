@@ -25,6 +25,8 @@ namespace SmartData.FindFake
         public VisualBlock visuals = new VisualBlock();
         [Tooltip("Prazno = zadržava trenutni font.")]
         public TMP_FontAsset font;
+        [Tooltip("Jezik brenda (npr. EN). Prazno = podrazumevani jezik igre.")]
+        public string language = "";
         [Range(0.5f, 4f)] public float tileAspect = 1f;
         public List<ThemeText> texts = new List<ThemeText>();
 

@@ -7,32 +7,32 @@
     {
       "id": "cocacola_tanja",
       "fake": "CocaCola_greska_tanja.png",
-      "description": "Slova su tanja"
+      "description": "The letters are thinner"
     },
     {
       "id": "cocacola_boja",
       "fake": "CocaCola_greska_boja.png",
-      "description": "Crvena je narandžastija"
+      "description": "The red is more orange"
     },
     {
       "id": "cocacola_ogledalo",
       "fake": "CocaCola_greska_ogledalo.png",
-      "description": "Logo je u ogledalu"
+      "description": "The logo is mirrored"
     },
     {
       "id": "cocacola_crtica",
       "fake": "CocaCola_greska_crtica.png",
-      "description": "Nedostaje crtica između reči"
+      "description": "The dash between the words is missing"
     },
     {
       "id": "cocacola_nagib",
       "fake": "CocaCola_greska_nagib.png",
-      "description": "Logo je blago nakrivljen"
+      "description": "The logo is slightly tilted"
     },
     {
       "id": "cocacola_spljosten",
       "fake": "CocaCola_greska_spljosten.png",
-      "description": "Logo je spljošten"
+      "description": "The logo is squashed"
     }
   ],
   "themeName": "Coca-Cola",

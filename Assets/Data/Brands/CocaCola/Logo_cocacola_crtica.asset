@@ -17,4 +17,4 @@ MonoBehaviour:
   active: 1
   correctSprite: {fileID: 21300000, guid: eb345bbfa4e684ae2b034992fa71da3e, type: 3}
   fakeSprite: {fileID: 21300000, guid: b7e256562ea6a48c9ae2e0a44d661162, type: 3}
-  differenceDescription: "Nedostaje crtica izme\u0111u re\u010Di"
+  differenceDescription: "The dash between the words is missing"

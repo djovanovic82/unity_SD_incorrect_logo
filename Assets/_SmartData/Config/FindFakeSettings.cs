@@ -107,6 +107,8 @@ namespace SmartData.FindFake
         [Header("Igrači")]
         public Color player1Accent = new Color(0.16f, 0.62f, 1f, 1f);
         public Color player2Accent = new Color(1f, 0.42f, 0.2f, 1f);
+        [Tooltip("Dugmad su u boji igrača. Isključeno = sva dugmad u boji dugmeta brenda.")]
+        public bool buttonsUsePlayerColor = true;
 
         [Header("Polja")]
         public Sprite tileSprite;

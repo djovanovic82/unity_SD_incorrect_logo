@@ -49,7 +49,7 @@ namespace SmartData.FindFake
                 UiStyle.Text(h.headline, app.typography, app.typography.resultSize, fontScale, app.visuals.textColor);
                 UiStyle.Text(h.caption, app.typography, app.typography.subtitleSize, fontScale, app.visuals.secondaryTextColor);
                 UiStyle.Text(h.score, app.typography, app.typography.scoreSize * 1.4f, fontScale, accent);
-                UiStyle.Button(h.playAgain, app.visuals, accent, app.typography, fontScale);
+                UiStyle.Button(h.playAgain, app.visuals, app.visuals.buttonsUsePlayerColor ? accent : app.visuals.buttonColor, app.typography, fontScale);
                 // standard v2.0: logo brenda u zoni svakog igrača i na rezultatu
                 Transform c = h.headline != null ? h.headline.transform.parent : null;
                 UiStyle.BrandLogo(c, app.visuals.brandLogo, new Vector2(0.30f, 0.84f), new Vector2(0.70f, 0.97f));

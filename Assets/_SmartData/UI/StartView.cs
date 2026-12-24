@@ -44,8 +44,9 @@ namespace SmartData.FindFake
 
         public override void ApplyStyle(FindFakeApp app, float fontScale)
         {
-            accent1 = app.visuals.player1Accent;
-            accent2 = app.visuals.player2Accent;
+            // boja dugmeta svakog igrača (ili zajednička boja dugmeta brenda)
+            accent1 = app.visuals.buttonsUsePlayerColor ? app.visuals.player1Accent : app.visuals.buttonColor;
+            accent2 = app.visuals.buttonsUsePlayerColor ? app.visuals.player2Accent : app.visuals.buttonColor;
             readyColor = app.visuals.correctColor;
             for (int p = 1; p <= 2; p++)
             {
@@ -54,7 +55,7 @@ namespace SmartData.FindFake
                 UiStyle.Text(h.playerName, app.typography, app.typography.titleSize * 0.7f, fontScale, accent);
                 UiStyle.Text(h.hint, app.typography, app.typography.subtitleSize, fontScale, app.visuals.secondaryTextColor);
                 UiStyle.Text(h.status, app.typography, app.typography.subtitleSize, fontScale, app.visuals.secondaryTextColor);
-                UiStyle.Button(h.button, app.visuals, accent, app.typography, fontScale);
+                UiStyle.Button(h.button, app.visuals, p == 2 ? accent2 : accent1, app.typography, fontScale);
                 Transform c = h.playerName != null ? h.playerName.transform.parent : null;
                 UiStyle.BrandLogo(c, app.visuals.brandLogo, new Vector2(0.25f, 0.82f), new Vector2(0.75f, 0.97f));
                 UiStyle.Anchors(h.playerName != null ? h.playerName.rectTransform : null, new Vector2(0.05f, 0.62f), new Vector2(0.95f, 0.80f));

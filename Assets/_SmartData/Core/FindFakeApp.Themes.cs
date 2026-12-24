@@ -31,6 +31,7 @@ namespace SmartData.FindFake
         {
             if (content.themes == null || index < 0 || index >= content.themes.Count || content.themes[index] == null) return;
             ThemePreset theme = content.themes[index];
+            ApplyThemeLanguage(ActiveTheme, theme);
             content.activeTheme = index;
 
             JsonUtility.FromJsonOverwrite(JsonUtility.ToJson(theme.visuals), visuals);
@@ -53,6 +54,18 @@ namespace SmartData.FindFake
             lastLogo = null;
             ApplyAll(Application.isPlaying ? ResolveProfileIndex() : display.editorPreviewProfileIndex);
             if (debug.logStateChanges) Debug.Log("[FindFake] Tema: " + theme.themeName);
+        }
+
+        /// <summary>Tema može da nosi svoj jezik (Coca-Cola: EN); posle nje tema bez jezika vraća podrazumevani (prvi).</summary>
+        private void ApplyThemeLanguage(ThemePreset previous, ThemePreset next)
+        {
+            if (content.languages == null) return;
+            if (!string.IsNullOrEmpty(next.language))
+            {
+                int i = content.languages.FindIndex(l => l != null && string.Equals(l.languageCode, next.language, System.StringComparison.OrdinalIgnoreCase));
+                if (i >= 0) content.activeLanguage = i;
+            }
+            else if (previous != null && previous != next && !string.IsNullOrEmpty(previous.language)) content.activeLanguage = 0;
         }
 
         private string ThemeLabel()

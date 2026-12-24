@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 — Coca-Cola: engleski, čitljiv rezultat igrača 2
+- Ime i rezultat igrača 2 su zlatni (u hubu su bili crni na tamnoj traci). Dugmad oba igrača ostaju bela (`buttonsUsePlayerColor`).
+- Coca-Cola tema je na engleskom: tema nosi svoj jezik (`ThemePreset.language`), prevedeni i opisi grešaka.
+
 ## 2026-12-11 — Camel brend po principu Heineken/Wargaming
 - Novi Camel logo (plavi natpis, žuta kamila) sa mekom senkom — isti logo svuda, GUID-ovi slika nepromenjeni.
 - Jedna žuta pustinja kao pozadina na svim ekranima (početni/rezultat i igra, landscape i portrait).

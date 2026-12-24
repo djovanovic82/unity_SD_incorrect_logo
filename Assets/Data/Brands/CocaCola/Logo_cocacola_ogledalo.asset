@@ -17,4 +17,4 @@ MonoBehaviour:
   active: 1
   correctSprite: {fileID: 21300000, guid: eb345bbfa4e684ae2b034992fa71da3e, type: 3}
   fakeSprite: {fileID: 21300000, guid: daed5a1e74ee64ac484f28185e60f06a, type: 3}
-  differenceDescription: Logo je u ogledalu
+  differenceDescription: "The logo is mirrored"
