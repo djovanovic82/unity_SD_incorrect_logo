@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33109ec89415942ea8d36079b5ae0e07, type: 3}
+  m_Name: FindFakeLogo
+  m_EditorClassIdentifier: 
+  themeName: SmartData
+  logoDatabase: {fileID: 11400000, guid: de957edfca6a0261188e9faf141b72bf, type: 2}
+  visuals:
+    backgroundColor: {r: 0.0471, g: 0.0627, b: 0.0941, a: 1}
+    backgroundSprite: {fileID: 21300000, guid: c41dca764f4009915fda2dc8741679dc, type: 3}
+    backgroundFit: 0
+    player1Accent: {r: 0.898, g: 0.4157, b: 0.5725, a: 1}
+    player2Accent: {r: 0.9647, g: 0.9686, b: 0.9843, a: 1}
+    tileSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    tileColor: {r: 0.1059, g: 0.1294, b: 0.1882, a: 1}
+    tileFrameColor: {r: 0.898, g: 0.4157, b: 0.5725, a: 0.6}
+    tileFrameThickness: 5
+    tileIconPadding: 0.06
+    correctColor: {r: 0.3569, g: 0.8902, b: 0.498, a: 1}
+    wrongColor: {r: 1, g: 0.302, b: 0.3686, a: 1}
+    revealColor: {r: 1, g: 0.6157, b: 0.7373, a: 1}
+    lockOverlayColor: {r: 0.0471, g: 0.0627, b: 0.0941, a: 0.6}
+    dividerColor: {r: 1, g: 1, b: 1, a: 0.35}
+    buttonSprite: {fileID: 21300000, guid: 5f6f44791e5a0465ac75fddc8cbd7d7b, type: 3}
+    buttonColor: {r: 0.6784, g: 0.1569, b: 0.3176, a: 1}
+    buttonTextColor: {r: 0.9647, g: 0.9686, b: 0.9843, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    secondaryTextColor: {r: 1, g: 1, b: 1, a: 0.78}
+    hudColor: {r: 0, g: 0, b: 0, a: 0.3}
+    adminPanelColor: {r: 0.0471, g: 0.0627, b: 0.0941, a: 0.97}
+    brandLogo: {fileID: 21300000, guid: c95a02471ebab9f081fa3e131a0aaa24, type: 3}
+    circleSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  font: {fileID: 0}
+  tileAspect: 1.6
+  texts:
+  - languageCode: SR
+    title: "DUEL"
+    subtitle: "Prona\u0111i pogre\u0161an logo pre protivnika \u2013 dodirni ekran za po\u010Detak"
+  - languageCode: EN
+    title: FIND THE FAKE LOGO
+    subtitle: "SmartData challenge \u2013 touch the screen to start"

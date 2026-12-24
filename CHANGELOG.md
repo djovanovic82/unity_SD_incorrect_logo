@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25 — SmartData brend
+- Pravi SmartData logo i šest grešaka.
+- Potpuno beo logo, tamna podloga, tamnocrvena i roze sa loga; igrači roze i beli, bez plave i narandžaste.
+- Odbrojavanje: tamnocrven kvadrat, beo broj.
+- Scena: `Assets/Scenes/Main_SmartData.unity`.
+
 ## 2026-12-24 — Tempo odbrojavanja kao u ostalim igrama
 - Broj po sekundu, pa „KRENI!/GO!“ 0,6 s. Broj je trajao 0,7 s.
 - Izgled je i dalje sopstveni crtež igre, ne zajednički kvadrat.
