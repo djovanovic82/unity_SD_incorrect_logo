@@ -169,7 +169,7 @@ namespace SmartData.FindFake
     public class TimingBlock
     {
         [Range(1, 10)] public int countdownFrom = 3;
-        [Min(0.1f)] public float countdownStep = 0.7f;
+        [Min(0.1f)] public float countdownStep = 1f;
         [Min(0f)] public float goMessageDuration = 0.6f;
         [Min(0f)] public float wrongFlashDuration = 0.35f;
         [Min(0f)] public float roundResultDuration = 2.5f;

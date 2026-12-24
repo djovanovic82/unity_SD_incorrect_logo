@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 — Tempo odbrojavanja kao u ostalim igrama
+- Broj po sekundu, pa „KRENI!/GO!“ 0,6 s. Broj je trajao 0,7 s.
+- Izgled je i dalje sopstveni crtež igre, ne zajednički kvadrat.
+
 ## 2026-12-24 — Coca-Cola: engleski, čitljiv rezultat igrača 2
 - Ime i rezultat igrača 2 su zlatni (u hubu su bili crni na tamnoj traci). Dugmad oba igrača ostaju bela (`buttonsUsePlayerColor`).
 - Coca-Cola tema je na engleskom: tema nosi svoj jezik (`ThemePreset.language`), prevedeni i opisi grešaka.

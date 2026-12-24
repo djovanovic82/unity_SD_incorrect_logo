@@ -519,7 +519,7 @@ MonoBehaviour:
     multiTouch: 1
   timing:
     countdownFrom: 3
-    countdownStep: 0.7
+    countdownStep: 1
     goMessageDuration: 0.6
     wrongFlashDuration: 0.35
     roundResultDuration: 2.5

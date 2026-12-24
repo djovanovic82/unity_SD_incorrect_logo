@@ -25,6 +25,9 @@ namespace SmartData.Core
         public bool singleSquare = true;
         [Tooltip("Stranica kvadrata kao deo kraće strane ekrana (hub: 20 %).")]
         [Range(0.05f, 0.5f)] public float sideOfShortSide = 0.2f;
+        [Tooltip("„KRENI!/GO!“ ostaje na zaobljenom kvadratu boje brenda (belo slovo, kvadrat se raširi), kao brojevi 3-2-1 — umesto slova u boji brenda bez podloge (nevidljivo na podlozi u istoj boji).")]
+        public bool goOnBrandSquare = true;
+        bool _goWide;
         int _shown = -1;
         float _popT = 1f;
 
@@ -65,6 +68,7 @@ namespace SmartData.Core
             if (singleSquare)
             {
                 if (_squares.Count != 1) Build(1);
+                if (_goWide) { _goWide = false; Layout(); }   // posle širokog „GO!“ kvadrat se vraća na standardnu veličinu
                 gameObject.SetActive(true);
                 _squares[0].gameObject.SetActive(true);
                 _squares[0].color = brandColor;
@@ -95,8 +99,24 @@ namespace SmartData.Core
         public void ShowGo(string text)
         {
             BrandColors();
-            if (_total == 0) Build(3);
+            if (_total == 0) Build(singleSquare ? 1 : 3);   // „KRENI!“ bez prethodnog broja
             gameObject.SetActive(true);
+            if (goOnBrandSquare && singleSquare && _squares.Count == 1)
+            {
+                Layout();
+                _go.color = numberColor;
+                _go.text = text;
+                _go.enabled = true;
+                _squares[0].gameObject.SetActive(true);
+                _squares[0].color = brandColor;
+                _numbers[0].enabled = false;
+                var sq = (RectTransform)_squares[0].transform;
+                _popT = 1f;
+                sq.localScale = Vector3.one;
+                _goWide = true;
+                WidenForGo();
+                return;
+            }
             _go.color = brandColor == Color.white && SDBrand.Current != null ? SDBrand.Current.onPrimary : brandColor;
             foreach (var s in _squares) s.gameObject.SetActive(false);
             _go.text = text;
@@ -169,6 +189,15 @@ namespace SmartData.Core
             g.anchorMin = Vector2.zero; g.anchorMax = Vector2.one;
             g.offsetMin = g.offsetMax = Vector2.zero;
             _go.fontSize = Mathf.Max(8, Mathf.RoundToInt(side * fontRatio));
+            if (_goWide) WidenForGo();   // promena veličine usred „KRENI!“ ne sme da vrati uzak kvadrat
+        }
+
+        void WidenForGo()
+        {
+            if (_squares.Count != 1 || _go == null) return;
+            var sq = (RectTransform)_squares[0].transform;
+            float side = sq.sizeDelta.y;
+            sq.sizeDelta = new Vector2(Mathf.Max(side, _go.preferredWidth + side * 0.45f), side);
         }
 
         static Text NewText(string name, Transform parent, Font f, Color color)
